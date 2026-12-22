@@ -1,0 +1,1 @@
+ALTER TABLE public.silver_categories ADD COLUMN price numeric DEFAULT 0;

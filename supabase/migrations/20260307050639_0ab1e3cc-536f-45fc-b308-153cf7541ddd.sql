@@ -1,0 +1,1 @@
+UPDATE categories SET parent_id = NULL WHERE id = 'a105b613-c6a6-42fa-a87a-983a0d3eeac1';

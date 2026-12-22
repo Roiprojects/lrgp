@@ -1,0 +1,1 @@
+UPDATE public.store_locations SET image_url = 'https://hjrzowmafdovwraujurj.supabase.co/storage/v1/object/public/product-images/stores/malleshwaram-new-gold.jpg' WHERE id = '1153ecae-f05d-4c46-b386-85a894d97dbf';

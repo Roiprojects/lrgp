@@ -1,0 +1,1 @@
+UPDATE public.store_locations SET hours = jsonb_build_object('weekdays', 'Mon - Sun: 10:00 AM - 8:30 PM', 'weekends', '10:00 AM - 9:00 PM', 'sunday', '11:00 AM - 7:00 PM') WHERE id = 'd78389ed-ca34-40cc-950d-8e57cdb423e5';
